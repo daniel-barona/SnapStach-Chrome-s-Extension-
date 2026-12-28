@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>SnapStach Shopping List</title>
+        <link rel="stylesheet" href="popup.css">
+        <script src="popup.js" defer></script>
+    </head>
+    <body>
+        <main class="app">
+        <header class="app-header">
+            <h1>SnapStach</h1>
+            <p>Save things you want to shop for.</p>
+        </header>
+
+        <form id="save-form">
+            <section class="item-preview" aria-labelledby="preview-heading">
+                <h2 id="preview-heading">Current item</h2>
+                <p id="item-preview" aria-live="polite">Loading page title…</p>
+            </section>
+
+            <label for="category">Choose a category</label>
+            <select id="category" name="category" required>
+            <option value="" disabled selected>Select a category</option>
+            <option value="Books">Books</option>
+            <option value="Clothes">Clothes</option>
+            <option value="Shoes">Shoes</option>
+            <option value="Electronics">Electronics</option>
+            <option value="Pets">Pets</option>
+            <option value="Health">Health</option>
+            </select>
+            <button id="save-item" type="submit">Save Item</button>
+            <p id="status" role="status" aria-live="polite"></p>
+        </form>
+
+        <section class="saved-items" aria-labelledby="saved-heading">
+            <h2 id="saved-heading">Saved items</h2>
+            <div id="shopping-list" aria-live="polite">
+                <!-- popup.js will create one separate list for each category. -->
+            </div>
+            <p id="empty-state">Your saved items will appear here.</p>
+        </section>
+        </main>
+    </body>
+</html>

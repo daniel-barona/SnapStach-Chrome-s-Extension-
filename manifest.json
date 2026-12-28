@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "name": "SnapStach",
+    "version": "1.0.0",
+    "description": "Save shopping links from your current tab by category.",
+    "permissions": ["activeTab", "storage"],
+    "action": {
+        "default_title": "SnapStach",
+        "default_popup": "popup.html",
+        "default_icon": {
+                "128": "images/icon128.png"
+            }
+    },
+    "icons": {
+        "128": "images/icon128.png"
+    }
+}

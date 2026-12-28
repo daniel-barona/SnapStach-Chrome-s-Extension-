@@ -1,0 +1,225 @@
+:root {
+    color-scheme: light;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #202124;
+    background: #f6f7fb;
+    font-synthesis: none;
+}
+
+/* Packaged with the extension so the delete icon works without a network. */
+@font-face {
+    font-family: "SnapStach Icons";
+    src: url("fonts/snapstach-icons.woff") format("woff");
+    font-style: normal;
+    font-weight: normal;
+    font-display: block;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 340px;
+    min-height: 280px;
+    margin: 0;
+    background: #f6f7fb;
+}
+
+.app {
+    padding: 18px;
+}
+
+.app-header {
+    margin-bottom: 18px;
+}
+
+h1,
+h2,
+p {
+    margin-top: 0;
+}
+
+h1 {
+    margin-bottom: 4px;
+    color: #5143b8;
+    font-size: 22px;
+}
+
+.app-header p {
+    margin-bottom: 0;
+    color: #5f6368;
+    font-size: 13px;
+}
+
+form {
+    display: grid;
+    gap: 9px;
+    padding: 14px;
+    border: 1px solid #e2e4ed;
+    border-radius: 10px;
+    background: #fff;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.item-preview {
+    display: grid;
+    gap: 5px;
+    padding: 10px;
+    border-radius: 7px;
+    background: #f2f0fc;
+}
+
+.item-preview h2 {
+    margin: 0;
+    color: #40339a;
+    font-size: 12px;
+}
+
+#item-preview {
+    overflow-wrap: anywhere;
+    margin: 0;
+    color: #34343a;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+select,
+button {
+    width: 100%;
+    min-height: 38px;
+    border-radius: 6px;
+    font: inherit;
+}
+
+select {
+    padding: 0 10px;
+    border: 1px solid #c9cbd4;
+    background: #fff;
+    color: #202124;
+}
+
+button {
+    border: 0;
+    background: #5143b8;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background: #40339a;
+}
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+    outline: 3px solid #a99ff0;
+    outline-offset: 2px;
+}
+
+button:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+#status {
+    min-height: 0;
+    margin: 0;
+    color: #3c6b3c;
+    font-size: 12px;
+}
+
+#status:empty {
+    display: none;
+}
+
+.saved-items {
+    margin-top: 20px;
+}
+
+h2 {
+    margin-bottom: 9px;
+    font-size: 15px;
+}
+
+#shopping-list {
+    display: grid;
+    gap: 13px;
+}
+
+.category-group {
+    display: grid;
+    gap: 6px;
+}
+
+.category-heading {
+    margin: 0;
+    color: #5143b8;
+    font-size: 13px;
+}
+
+.category-list {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.shopping-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px;
+    border: 1px solid #e2e4ed;
+    border-radius: 7px;
+    background: #fff;
+    font-size: 12px;
+}
+
+.item-link {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    color: #3158a6;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.delete-item {
+    display: inline-grid;
+    flex: 0 0 30px;
+    place-items: center;
+    width: 30px;
+    min-height: 30px;
+    padding: 0;
+    border: 0;
+    border-radius: 5px;
+    background: transparent;
+    color: #a33131;
+    font-family: "SnapStach Icons";
+    font-size: 18px;
+    font-weight: normal;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.delete-item:hover {
+    background: #fce8e8;
+    color: #7d2020;
+}
+
+#empty-state {
+    margin: 0;
+    color: #6f727a;
+    font-size: 12px;
+}
+
+#empty-state[hidden] {
+    display: none;
+}
